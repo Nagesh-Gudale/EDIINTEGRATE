@@ -1,0 +1,5 @@
+# Core EDI Engine Dependencies
+streamlit
+pandas
+pyx12
+requests
